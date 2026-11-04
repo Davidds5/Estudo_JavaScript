@@ -11,3 +11,13 @@ const barbeiro = {
 };
 
 console.log(barbeiro.nome)
+const campoDinamico = 'especialidade';
+console.log(barbeiro[campoDinamico])
+
+
+console.log(barbeiro.realizarCorte())
+
+barbeiro.telefone = '11 9000000000000'
+Object.freeze(barbeiro)
+barbeiro.nome = 'Nao sei'
+console.log(barbeiro)

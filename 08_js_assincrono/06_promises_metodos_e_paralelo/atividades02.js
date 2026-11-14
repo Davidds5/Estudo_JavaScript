@@ -3,9 +3,16 @@ async function listaTarefasPendentes() {
 
     const dados = await resultado.json();
 
-    if (dados.completed === false) {
-        console.log(dados.slice(0, 5))
+    const pendentes = dados.filter(tarefa => tarefa.completed === false);
 
-    }
-    fo
+    const cincoPrimeiras = pendentes.slice(0, 5)
+
+    cincoPrimeiras.forEach(tarefa => {
+        console.log(`[PENDENTE] ID: ${tarefa.id}: ${tarefa.title}`)
+
+
+    });
+
 }
+
+listaTarefasPendentes();

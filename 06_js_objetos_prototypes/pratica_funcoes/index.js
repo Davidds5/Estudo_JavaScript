@@ -1,15 +1,5 @@
-// ===================================================================
-// 🎯 PRÁTICA: FUNÇÕES EM JAVASCRIPT
-// ===================================================================
-
-// Digite o seu código aqui abaixo para testar os tipos de funções:
-
-function somar(a, b) {
-    return a + b
+function somar(...numeros) {
+    return numeros.reduce((total, n) => total + n, 0)
 }
 
-console.log(somar(1, 2))
-
-
-const soma = function (a, b) {
-}
+console.log(somar(1, 2, 3, 4))

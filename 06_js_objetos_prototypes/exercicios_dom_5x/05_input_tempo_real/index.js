@@ -17,6 +17,22 @@ const buttonEnviar = document.querySelector('#btn-enviar');
 
 bio.addEventListener('input', () => {
     const tamanho = bio.value.length;
-    contador.textContent = tamanho;
+    contador.textContent = `${tamanho} / 50 caracteres`;
+
+    if (tamanho >= 40) {
+        bio.style.color = 'red';
+        contador.style.color = 'red';
+    } else {
+        bio.style.color = 'black';
+        contador.style.color = 'black';
+    }
+
+
+    if (bio.value.trim().length === 0) {
+        buttonEnviar.disabled = true;
+
+    } else {
+        buttonEnviar.disabled = false;
+    }
 
 })

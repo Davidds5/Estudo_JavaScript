@@ -13,3 +13,16 @@
 // Minha previsão: 
 
 // Digite seu código abaixo:
+
+const produto = {
+    nome: 'Irineu',
+    valor: 20.00,
+
+    mostraResumo: () => {
+        console.log(`Nome do produto: ${this.nome} | Valor do Produto ${this.valor}`)
+
+    }
+
+}
+
+produto.mostraResumo()

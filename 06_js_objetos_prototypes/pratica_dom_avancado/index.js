@@ -24,8 +24,7 @@ form.addEventListener('submit', (evento) => {
 })
 
 lista.addEventListener('click', (evento) => {
-    if (evento.target.tagName == 'LI') {
+    if (evento.target.tagName === 'LI') {
         evento.target.classList.toggle('concluido')
     }
-
 })

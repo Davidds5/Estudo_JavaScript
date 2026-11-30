@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>04 - Lista com Botão Remover</title>
+    <style>
+        body { font-family: sans-serif; padding: 40px; }
+        li { margin: 8px 0; display: flex; gap: 10px; align-items: center; }
+        .btn-apagar { cursor: pointer; background: #ff4d4d; color: white; border: none; border-radius: 4px; padding: 4px 8px; }
+    </style>
+</head>
+<body>
+    <h2>📝 Lista de Tarefas</h2>
+    <form id="form-tarefa">
+        <input type="text" id="input-tarefa" placeholder="Nova tarefa...">
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista"></ul>
+
+    <script src="./index.js"></script>
+</body>
+</html>

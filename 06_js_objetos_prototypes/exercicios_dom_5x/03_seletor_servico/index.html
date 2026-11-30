@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>03 - Seletor de Serviço</title>
+    <style>
+        body { font-family: sans-serif; padding: 40px; }
+        .container { display: flex; gap: 15px; margin: 20px 0; }
+        .card { padding: 20px; border: 2px solid #ccc; border-radius: 8px; cursor: pointer; }
+        .selecionado { border-color: #d4af37; background-color: #fff9db; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>💈 Escolha seu Serviço</h2>
+    <div class="container" id="vitrine">
+        <div class="card">Corte Degradê - R$ 35</div>
+        <div class="card">Barba Completa - R$ 25</div>
+        <div class="card">Combo Corte + Barba - R$ 55</div>
+    </div>
+    <p id="resumo">Nenhum serviço selecionado.</p>
+
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -23,15 +23,33 @@
 //    Teste passando um array `[50, 80, 100]` e uma arrow function que dá 10% de desconto (`v => v * 0.9`).
 
 // Digite seu código abaixo:
-
 function buscarClienteCB(id, callback) {
-    setTimeout(() => {
-        callback({ id, nome: 'Lucas' })
-        console.log(`ID: ${id}`)
-    }, 1000)
+    setTimeout(() => callback({ id, nome: 'Lucas' }), 200)
+
+}
+
+function buscarServicoCB(cliente, callback) {
+    setTimeout(() => callback({ cliente: cliente.nome, preco: 45 }), 200)
+}
+
+function confirmarCB(dados, callback) {
+    setTimeout(() => callback(`Confirmado: ${dados.cliente} -R$ ${dados.preco}`), 200)
 }
 
 buscarClienteCB(1, (cliente) => {
-    console.log(`ID: ${cliente.id} | Nome: ${cliente.nome}`)
-
+    buscarServicoCB(cliente, (dados) => {
+        confirmarCB(dados, (mensagem) => {
+            console.log('(1) callback: ', mensagem)
+        })
+    })
 })
+
+
+function buscarCliente(id) {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve({ id, nome: 'Lucas' })
+        }, 200)
+    })
+}
+
